@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Читає екран замовлення Bolt Driver і показує, чи воно вигідне. Нічого не натискає і нікуди не надсилає.</string>
+</resources>
